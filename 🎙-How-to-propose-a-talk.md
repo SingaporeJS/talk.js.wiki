@@ -10,5 +10,5 @@ From time to time, we might ask you to make some adjustments such as keeping you
 
 
 🎵 _**Some advice**_
-- Think about what is it in for the audience, share with them your knowledge or experience
+- Do think about what is it in for the audience, share with them your knowledge or experience
 - Avoid simply promoting your project or product, we're happy to learn about it but we want to see some code
