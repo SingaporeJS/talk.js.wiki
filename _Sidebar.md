@@ -17,3 +17,7 @@
 ## Talks	
 
  [2019](Talks-2019)	
+
+## Get in Touch
+
+ [Reach out](💬-Reach-out)
