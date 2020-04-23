@@ -5,3 +5,7 @@
 4. Inform @engineersftw for video recordings
 5. Announce event on different platforms - Facebook, Telegram, Gitter, Slack, etc
 6. Prepare deck for event
+
+_Note to organizers:_
+- Check [public holidays](http://www.mom.gov.sg/employment-practices/public-holidays) before planning events
+- Check [EngineersSG](https://engineers.sg/events/) for event clashes
