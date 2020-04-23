@@ -1,1 +1,1 @@
-Hello, you'll find on the right a list of hopefully helpful information.
+Hello, you'll find here a list of hopefully helpful information.
