@@ -1,3 +1,4 @@
+## Shortcuts
 
  [Code of Conduct](https://github.com/SingaporeJS/talk.js/blob/master/code-of-conduct.md)
 
