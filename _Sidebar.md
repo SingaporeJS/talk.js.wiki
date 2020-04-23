@@ -4,9 +4,9 @@
 
 # Organisers
 
- [Checklist: New Event](Organiser:-Checklist-of-Steps-when-Creating-a-New-Event)	
+ [Checklist: New Event](Checklist-of-Steps-when-Creating-a-New-Event)	
 
 # Talks	
 
- [Talks: 2019](Talks:-2019)	
+ [Talks: 2019](Talks-2019)	
   
