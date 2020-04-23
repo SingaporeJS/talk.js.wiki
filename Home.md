@@ -7,3 +7,10 @@ SingaporeJS is a dev community run by volunteers that started with its first mee
 Regardless of whether you're a first time speaker or a usual on the international talk circuit, we welcome you. With the only caveat being we abide by a strict code of conduct here essentially summarised by "Be nice, and if you can't, don't be mean".
 
 See you around. 👋 
+
+### Links
+
+For upcoming and past events -> [MeetUp](https://www.meetup.com/Singapore-JS/)
+For information on upcoming talks -> [open issues](https://github.com/SingaporeJS/talk.js/issues)
+For information on past talks -> [closed issues](https://github.com/SingaporeJS/talk.js/issues?q=is%3Aissue+is%3Aclosed)
+For recordings of past talks -> [SingaporeJS on Engineers.JS](https://engineers.sg/organization/singaporejs)
