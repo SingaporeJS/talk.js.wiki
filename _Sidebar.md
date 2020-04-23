@@ -1,6 +1,7 @@
-## How To
+## General
 
  [Propose a New Talk](🎙-How-to-propose-a-talk)	
+ [Notes to Speakers)(📝-Notes-to-Speakers)
 
 ## Organisers
 
