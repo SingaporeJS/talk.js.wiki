@@ -1,10 +1,12 @@
 ## General
 
+ [Code of Conduct](https://github.com/SingaporeJS/talk.js/blob/master/code-of-conduct.md)
+
+## Speakers
+
  [Propose a New Talk](🎙-How-to-propose-a-talk)	
  
  [Notes for Speakers](📝-Notes-to-Speakers)
-
- [Code of Conduct](https://github.com/SingaporeJS/talk.js/blob/master/code-of-conduct.md)
 
 ## Organisers
 
