@@ -10,7 +10,7 @@
 
  [Checklist - New Event](Checklist-of-Steps-when-Creating-a-New-Event)	
 
-## Venue Sponsors
+## Venue
  
  [Checklist for Venue Sponsor](https://github.com/SingaporeJS/talk.js/blob/master/venue-sponsors.md)
 
