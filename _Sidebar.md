@@ -1,12 +1,12 @@
-# General
+## How To
 
- [Propose: New Talk](🎙-How-to-propose-a-talk)	
+ [Propose a New Talk](🎙-How-to-propose-a-talk)	
 
-# Organisers
+## Organisers
 
- [Checklist: New Event](Checklist-of-Steps-when-Creating-a-New-Event)	
+ [Checklist - New Event](Checklist-of-Steps-when-Creating-a-New-Event)	
 
-# Talks	
+## Talks	
 
- [Talks: 2019](Talks-2019)	
+ [2019](Talks-2019)	
   
