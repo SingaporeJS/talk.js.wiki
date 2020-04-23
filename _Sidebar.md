@@ -1,6 +1,7 @@
 ## Shortcuts
 
  [Code of Conduct](https://github.com/SingaporeJS/talk.js/blob/master/code-of-conduct.md)
+ [Reach out](💬-Reach-out)
 
 ### Speakers
 
@@ -16,10 +17,8 @@
  
  [Checklist for Venue Sponsor](https://github.com/SingaporeJS/talk.js/blob/master/venue-sponsors.md)
 
-### Talks	
+### Archives	
 
- [2019](📰--Talks-2019)	
+ [Talks from 2019](📰--Talks-2019)	
 
-### Get in Touch
 
- [Reach out](💬-Reach-out)
