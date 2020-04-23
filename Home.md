@@ -10,7 +10,7 @@ See you around. 👋
 
 ### Links
 
-For upcoming and past events -> [MeetUp](https://www.meetup.com/Singapore-JS/)
+For upcoming and past events -> [Meetup](https://www.meetup.com/Singapore-JS/)
 
 For information on upcoming talks -> [open issues](https://github.com/SingaporeJS/talk.js/issues)
 
