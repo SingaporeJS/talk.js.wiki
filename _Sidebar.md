@@ -10,6 +10,10 @@
 
  [Checklist - New Event](Checklist-of-Steps-when-Creating-a-New-Event)	
 
+## Venue Sponsors
+ 
+ [Checklist for Venue Sponsor](https://github.com/SingaporeJS/talk.js/blob/master/venue-sponsors.md)
+
 ## Talks	
 
  [2019](Talks-2019)	
