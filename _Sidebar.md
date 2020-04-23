@@ -10,7 +10,7 @@
 
 ## Organisers
 
- [Checklist for New Event](Checklist-of-Steps-when-Creating-a-New-Event)	
+ [Checklist for New Event](📋-Checklist-for-Creating-a-New-Event)	
 
 ## Venue
  
