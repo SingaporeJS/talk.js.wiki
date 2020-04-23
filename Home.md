@@ -6,4 +6,4 @@ SingaporeJS is a dev community run by volunteers that started with its first mee
 
 Regardless of whether you're a first time speaker or a usual on the international talk circuit, we welcome you. With the only caveat being we abide by a strict code of conduct here essentially summarised by "Be nice, and if you can't, don't be mean".
 
-See you around.
+See you around. 👋 
