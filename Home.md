@@ -1,1 +1,1 @@
-Welcome to the talk.js wiki!
+Hello, you'll find on the right a list of hopefully helpful information.
