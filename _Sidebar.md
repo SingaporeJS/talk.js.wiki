@@ -1,6 +1,6 @@
-# Overview:
+# General
 
- [Propose New Talk](🎙-How-to-propose-a-talk)	
+ [Propose: New Talk](🎙-How-to-propose-a-talk)	
 
 # Organisers
 
