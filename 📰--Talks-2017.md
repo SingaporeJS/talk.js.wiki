@@ -18,7 +18,7 @@ Break | Dec  | - | Holiday Break
 [feb]: https://www.meetup.com/Singapore-JS/events/237697521/ "talk.js - February 2017"
 [mar]: https://www.meetup.com/Singapore-JS/events/237845979/ "talk.js - March 2017"
 [apr]: https://www.meetup.com/Singapore-JS/events/238722335/ "talk.js - April 2017"
-[may]: https://www.meetup.com/Singapore-JS/events/239896507/ - May 2017"
+[may]: https://www.meetup.com/Singapore-JS/events/239896507/ "talk.js - May 2017"
 [jun]: https://www.meetup.com/Singapore-JS/events/240521034/ "talk.js - June 2017"
 [jul]: https://www.meetup.com/Singapore-JS/events/241600740/ "talk.js - July 2017"
 [1]: https://github.com/SingaporeJS/talk.js/issues/1 "talk.js - August 2017"
