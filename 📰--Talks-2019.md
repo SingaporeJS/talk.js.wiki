@@ -13,7 +13,7 @@ Event   | Date                         | Venue  | Remarks |
 [talk.js - Sep][26] | 11 Sep (Wed) | Cloudflare | 
 [talk.js - Oct][28] | 09 Oct (Wed) | SP Digital | Components Components Components!
 [talk.js - Nov][30] | 13 Nov (Wed) | Ascenda | 
-[talk.js - Dec][#] | -  | - | Holiday break month. :)
+Break | Dec | - | Holiday break month. :)
 
 [#]: https://github.com/SingaporeJS/talk.js/issues/ "talk.js"
 [18]: https://github.com/SingaporeJS/talk.js/issues/18 "chat.js - January 2019"
