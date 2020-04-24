@@ -3,7 +3,7 @@
 Event   | Date                         | Venue  | Remarks |
 :--------|:-----------------------------|:-------|:--------|
 [talk.js - Jan][6] | 24 Jan (Wed) | Microsoft | 
-[talk.js - Feb][9] | 21 Feb (Wed) | Microsoft | Holiday Break
+[talk.js - Feb][9] | 21 Feb (Wed) | Microsoft | Holiday Month No talks
 [talk.js - Mar][10] | 21 Mar (Wed) | Microsoft | Cancelled
 Break | Apr | - |
 Break | May | - |
