@@ -5,14 +5,14 @@ Event   | Date                         | Venue  | Remarks |
 [talk.js - Jan][6] | 24 Jan (Wed) | Microsoft | 
 [talk.js - Feb][9] | 21 Feb (Wed) | Microsoft | 
 [talk.js - Mar][10] | 21 Mar (Wed) | Microsoft | 
-Break | Apr | - |
-Break | May | - |
+- | Apr | - |
+- | May | - |
 [talk.js - Jun][11] | 20 Jun (Wed) | SP Digital |
 [talk.js - Jul][12] | 18 Jul (Wed) | Singtel | 
 [talk.js - Aug][13] | 29 Aug (Wed) | Carousell | 
 [talk.js - Sep][14] | 26 Sep (Wed) | AWS | 
 [talk.js - Oct][15] | 24 Oct (Wed) | PayPal |
-Break | Nov | | 
+- | Nov | | 
 [talk.js - Dec][#] | -  | - | Holiday Break
 
 [#]: https://github.com/SingaporeJS/talk.js/issues/ "talk.js"
