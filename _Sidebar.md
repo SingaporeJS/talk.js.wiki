@@ -20,6 +20,8 @@
 
 ### Archives	
 
- [Talks from 2019](📰--Talks-2019)	
+ [Talks from 2019](📰--Talks-2019)
+
+ [Talks from 2018](📰--Talks-2018)
 
 
