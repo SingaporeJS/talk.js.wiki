@@ -12,7 +12,7 @@ Event   | Date                         | Venue  | Remarks |
 [talk.js - Aug][13] | 29 Aug (Wed) | Carousell | 
 [talk.js - Sep][14] | 26 Sep (Wed) | AWS | 
 [talk.js - Oct][15] | 24 Oct (Wed) | PayPal |
-- | Nov | | 
+- | Nov | - | 
 [talk.js - Dec][#] | -  | - | Holiday Break
 
 [#]: https://github.com/SingaporeJS/talk.js/issues/ "talk.js"
