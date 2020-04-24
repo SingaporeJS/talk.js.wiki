@@ -13,7 +13,7 @@ Break | May | - |
 [talk.js - Sep][14] | 26 Sep (Wed) | AWS | 
 [talk.js - Oct][15] | 24 Oct (Wed) | PayPal |
 Break| Nov | - | 
-[talk.js - Dec][#] | -  | - | Holiday Break
+Break | Dec  | - | Holiday Break
 
 [#]: https://github.com/SingaporeJS/talk.js/issues/ "talk.js"
 [6]: https://github.com/SingaporeJS/talk.js/issues/6 "talk.js - January 2018"
