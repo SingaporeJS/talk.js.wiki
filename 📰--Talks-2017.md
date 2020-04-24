@@ -6,7 +6,7 @@ Event   | Date                         | Venue  | Remarks |
 Break | Apr | - |
 Break | May | - |
 [talk.js - Jun][] | Jun (Wed) |  |
-[talk.js - Jul][0] | 18 Jul (Wed) | | 
+[talk.js - Jul][a] | 18 Jul (Wed) | | 
 [talk.js - Aug][1] | 16 Aug (Wed) | PayPal | 
 [talk.js - Sep][2] | 20 Sep (Wed) | PayPal | 
 [talk.js - Oct][3] | 25 Oct (Wed) | PayPal |
@@ -19,7 +19,7 @@ Break | Dec  | - | Holiday Break
 []: https://github.com/SingaporeJS/talk.js/issues/10 "talk.js - March 2018"
 []: https://github.com/SingaporeJS/talk.js/issues/11 "talk.js - June 2018"
 
-[0]: https://www.meetup.com/Singapore-JS/events/241600740/ "talk.js - July 2017"
+[a]: https://www.meetup.com/Singapore-JS/events/241600740/ "talk.js - July 2017"
 
 [1]: https://github.com/SingaporeJS/talk.js/issues/1 "talk.js - August 2017"
 [2]: https://github.com/SingaporeJS/talk.js/issues/2 "talk.js - September 2017"
