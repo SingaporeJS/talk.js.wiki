@@ -2,7 +2,7 @@
 
 Event   | Date                         | Venue  | Remarks |
 :--------|:-----------------------------|:-------|:--------|
-[chat.js - Jan][6] | 24 Jan (Wed) | Microsoft | 
+[talk.js - Jan][6] | 24 Jan (Wed) | Microsoft | 
 [talk.js - Feb][9] | 21 Feb (Wed) | Microsoft | 
 [talk.js - Mar][10] | 21 Mar (Wed) | Microsoft | 
 Break | Apr | - |
@@ -16,7 +16,7 @@ Break | Nov | |
 [talk.js - Dec][#] | -  | - | Holiday Break
 
 [#]: https://github.com/SingaporeJS/talk.js/issues/ "talk.js"
-[6]: https://github.com/SingaporeJS/talk.js/issues/6 "chat.js - January 2019"
+[6]: https://github.com/SingaporeJS/talk.js/issues/6 "talk.js - January 2018"
 [9]: https://github.com/SingaporeJS/talk.js/issues/9 "talk.js - February 2018"
 [10]: https://github.com/SingaporeJS/talk.js/issues/10 "talk.js - March 2018"
 
