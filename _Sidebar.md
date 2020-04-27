@@ -10,6 +10,8 @@
  
  [Notes for Speakers](📝-Notes-to-Speakers)
 
+ [Ideas for Topics](👓-Suggested-Topics)
+
 ### Organisers
 
  [Checklist for New Event](📋-Checklist-for-Creating-a-New-Event)	
