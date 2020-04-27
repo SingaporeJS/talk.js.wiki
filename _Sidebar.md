@@ -28,3 +28,4 @@
 
  [Talks from 2017](📰--Talks-2017)
 
+ [Recordings of Past Talks](https://engineers.sg/organization/singaporejs)
